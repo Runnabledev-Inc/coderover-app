@@ -7,3 +7,5 @@ Thumbs.db
 dist-release/
 *.exe
 *.exe.sig
+
+.idea/**

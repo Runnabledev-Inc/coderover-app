@@ -1,27 +1,27 @@
 # CodeRover
 
-CodeRover is a free, local-first AI coding agent desktop app for Windows, macOS, and Linux - describe what you need and it edits your code, runs commands, and gets the task done on your own machine.
+CodeRover is a free, local-first AI coding agent desktop app for developers working on new or existing projects. Describe a task in plain language and it can search and edit your code, run commands, and help you build and test on Windows, macOS, or Linux.
 
-<p align="center">
-  <a href="#install">
-    <img alt="Download CodeRover" src="https://img.shields.io/badge/Download-CodeRover-276d70?style=for-the-badge&logo=rocket&logoColor=white">
-  </a>
-</p>
+**[Download the latest release](../../releases/latest)**
 
-## About CodeRover
+## Why CodeRover?
 
-CodeRover is an AI coding agent that runs as a native desktop application on your own machine. Describe what you need in plain language and CodeRover handles the rest - whether you are starting a project from scratch or working in an existing codebase. It reads your code, makes targeted edits, runs builds and tests, searches your project, and works in a loop until the task is done.
-
-Everything runs locally: your code and the commands the agent runs stay on your machine. You review every change in the Changes tab before anything is committed - the agent never commits on its own unless you ask it to.
-
-CodeRover is bring-your-own-key. Connect the AI provider you prefer - Anthropic, OpenAI, any OpenAI-compatible provider, or a local model via Ollama - and you pay that provider directly at cost. There is no subscription and no CodeRover account required.
+- **Local-first execution:** CodeRover runs on your machine, as do the commands it executes. See [Data and Telemetry](#data-and-telemetry) for how AI provider requests work.
+- **Bring your own AI provider:** Connect Anthropic, OpenAI, an OpenAI-compatible provider, or a local model via [Ollama](https://ollama.com). CodeRover also supports GitHub Copilot subscriptions.
+- **Built-in code review:** Review changes in the Changes tab before committing them. CodeRover does not commit unless you ask it to.
 
 ## Getting started
+
+1. [Download](../../releases/latest) and install the build for your platform using the instructions below.
+2. Open CodeRover and configure an AI provider in settings, or connect a local model through Ollama.
+3. Attach a project folder in the composer, describe a task, and review the resulting changes in the Changes tab.
+
+For provider setup, app usage, and troubleshooting, see the [CodeRover documentation](https://coderover.dev/docs).
 
 ### Prerequisites
 
 - A modern 64-bit OS: Windows 10/11, macOS 11 (Big Sur) or later, or a Debian/Ubuntu-based Linux distribution.
-- An AI provider API key (Anthropic, OpenAI, or any OpenAI-compatible provider). No key? You can point CodeRover at a local model with [Ollama](https://ollama.com) instead.
+- An AI provider API key (Anthropic, OpenAI, or an OpenAI-compatible provider), a GitHub Copilot subscription, or a local model through [Ollama](https://ollama.com). CodeRover itself does not require an account.
 
 Everything else - including the Java runtime and database CodeRover uses - is bundled in the installer. No extra setup required.
 
@@ -38,11 +38,43 @@ Download the latest build for your platform from the [**Releases**](../../releas
 
 On Linux, install the package with `sudo apt install ./CodeRover_<version>_amd64.deb`.
 
-When you open CodeRover for the first time it starts with a local account - no sign-in required - and takes you straight to the agent. Add your AI provider API key in settings and start chatting. To work on a specific project, attach a folder in the composer before sending your message.
+> **Heads up:** Windows or macOS may warn about an unrecognized or unknown publisher. See [Why the "unknown publisher" warning?](#why-the-unknown-publisher-warning) for platform-specific guidance.
+
+### Verifying your download
+
+When a release includes a `SHA256SUMS.txt` file, compare the hash of your download against the matching line in that file:
+
+```powershell
+# Windows (PowerShell)
+Get-FileHash .\CodeRover_<version>_x64-setup.exe -Algorithm SHA256
+```
+
+```bash
+# macOS / Linux
+shasum -a 256 CodeRover_<version>_*.dmg   # macOS
+sha256sum CodeRover_<version>_amd64.deb    # Linux
+```
 
 ### Updates
 
 CodeRover on **Windows and macOS** updates itself automatically via the built-in updater. On **Linux**, download and reinstall the latest `.deb` to upgrade. You can always grab the newest build from the [Releases](../../releases/latest) page.
+
+## Why the "unknown publisher" warning?
+
+Windows and macOS may show a caution dialog if they cannot verify the publisher. Download from the official [Releases](../../releases/latest) page and check the release information before proceeding. A checksum can help detect a mismatched download, but it does not independently verify the publisher (see [Verifying your download](#verifying-your-download)).
+
+If you decide to continue, here are the platform-specific steps:
+
+**Windows (Defender SmartScreen)**
+
+1. Run the downloaded `CodeRover_<version>_x64-setup.exe`.
+2. When the blue **"Windows protected your PC"** dialog appears, click **More info**.
+3. Click **Run anyway**, then continue through the installer.
+
+> If you don't see a **Run anyway** button (only **Don't run**), SmartScreen is set to *Block* mode on your machine. Either set **Windows Security → App & browser control → Reputation-based protection → Check apps and files** to **Warn**, or clear the download's "from the internet" flag first with PowerShell:
+> ```powershell
+> Unblock-File -Path "$HOME\Downloads\CodeRover_<version>_x64-setup.exe"
+> ```
 
 **macOS (Gatekeeper)**
 
@@ -54,12 +86,12 @@ CodeRover on **Windows and macOS** updates itself automatically via the built-in
 
 ## This repository
 
-This repo is the public download and auto-update home for the CodeRover desktop app. Use it to:
+This repository is the public download, auto-update, and feedback hub for the CodeRover desktop app. It does not contain the application source code. Use it to:
 
 - Download releases from the [Releases](../../releases) page
 - File bugs and feature requests
 
-Each release includes the per-platform installers, the macOS/Windows updater bundles and their signatures, a `latest.json` updater manifest, and a `SHA256SUMS.txt` checksum file for verifying downloads.
+Releases provide platform installers and may also include updater bundles, an updater manifest, and checksums for verifying downloads.
 
 ## Feedback
 
@@ -75,6 +107,8 @@ Report problems or feature requests in the [Issues](../../issues) tab. When fili
 
 © Runnable, Inc. All rights reserved.
 
-## Data & Telemetry
+## Data and Telemetry
 
-The CodeRover desktop app runs locally and does not send your code or conversations anywhere except to the AI provider you configure. The [coderover.dev](https://coderover.dev) website uses Google Analytics to measure page visits and download clicks to improve the product.
+CodeRover and the commands it runs execute locally. When you use a cloud AI provider, your prompts and relevant context, which may include code, are sent to that provider to process your requests. You can also configure a local model through Ollama.
+
+The [coderover.dev](https://coderover.dev) website uses Google Analytics to measure page visits and download clicks to improve the product.

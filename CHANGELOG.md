@@ -2,6 +2,15 @@
 
 All notable changes to the CodeRover desktop app are documented here.
 
+## v0.5.0
+
+- Slash commands: Added built-in commands (/help, /compact, /clear, /init, /memory) and support for custom prompt files, arguments, and command metadata.
+- Automatic project memory: Agents can save and use persistent per-project notes, with a /memory viewer.
+- Artifacts and turn diffs: Tool outputs can be browsed as chat artifacts; turn-level file snapshots can be reviewed with privacy and ownership safeguards. Diff viewing now uses Monaco, with improved panel layout.
+- Improved chat activity: Combined artifacts, tasks, and changed files into an activity bar, with clearer running-chat indicators and status details.
+- Richer Markdown: Added Mermaid diagrams and KaTeX math rendering.
+- Bug fixes and improvements
+
 ## v0.4.0
 
 **Added**

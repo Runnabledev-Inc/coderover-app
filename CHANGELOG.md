@@ -2,6 +2,54 @@
 
 All notable changes to the CodeRover desktop app are documented here.
 
+## v0.6.0
+
+**Code Review**
+
+- Diff-focused reviews across all depths: Lite, Medium, and Full review changed lines; surrounding code and callers provide read-only context rather than additional review targets.
+- Added file selection for working-tree reviews.
+- Added review walkthroughs with change summaries, per-file summaries, risk levels, and context-file visibility.
+- Added explicit skipped-file reporting for unsupported or irrelevant changes, including binaries, generated files, lockfiles, and whitespace-only edits.
+- Improved finding validation, changed-line anchoring, and duplicate filtering.
+- Refreshed review progress displays and finding presentation.
+
+**Coding Agent**
+
+- Added session reference workspaces so registered reference paths, purposes, and scope constraints remain available across compaction and delegation.
+- References are chat-scoped and revision-checked.
+- Stored in memory; expire after 12 idle hours or a backend restart.
+- Registration does not grant filesystem access.
+- Improved preservation of user-provided paths and edit restrictions during conversation summarization.
+- Refreshed existing goals, todos, pinned notes, and preferences at model-call boundaries for main and delegated runs - without a requirement-extraction model call.
+- Isolated child-agent scratchpads and restricted child access to parent-state writers.
+- Prevented automatic pre-response retries after a run has started executing tools.
+- Made durable-context loading failures visible instead of silently omitting context.
+
+**Tool Execution and Permissions**
+
+- Added resource-aware tool scheduling:
+  - Independent reads can execute concurrently.
+  - Conflicting mutations execute in order.
+  - Mutations in separate, non-overlapping workspaces can proceed independently.
+  - Shell and unclassified operations default to exclusive execution.
+- Background commands retain scheduling protection until their processes exit, including after tool timeouts.
+- Added an explicit workspace-service option for long-running development servers and watchers.
+- Preserved output-reading and stop controls while other operations are waiting.
+- Improved approved access outside the working workspace, separating read approvals from mutation approvals.
+- Preserved approval modes in fallback workspaces and tightened isolated-worktree write boundaries.
+
+**Chat Experience**
+
+- Large pasted text is automatically converted into a text attachment.
+- Added attachment-only drafts, including support in send, queue, and steering flows.
+- Applied shared attachment-count limits across uploaded files and referenced paths.
+- User messages now render Markdown with improved wrapping.
+- Replaced static chat icons with status dots while retaining working indicators.
+
+**Fixes and Maintenance**
+
+- Fixed Lucene clause-limit failures in large code-graph and wildcard-import lookups.
+
 ## v0.5.0
 
 - Slash commands: Added built-in commands (/help, /compact, /clear, /init, /memory) and support for custom prompt files, arguments, and command metadata.

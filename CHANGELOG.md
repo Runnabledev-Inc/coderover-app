@@ -2,6 +2,22 @@
 
 All notable changes to the CodeRover desktop app are documented here.
 
+## v0.7.0
+
+**Features**
+
+- GitHub pull request review inbox: GitHub device authorization with per-user credentials, remote PR browsing, AI analysis, inline comment drafts, and review submission.
+- OAuth for remote MCP servers: OAuth discovery, PKCE authorization, and in-memory token lifecycle, with configuration and authorization controls.
+- MCP tool catalog discovery: Paginated browsing, server filtering, and on-demand schemas for large catalogs.
+- Relative timestamps in the chat list: Last-updated time under each chat title, falling back to creation time.
+- Filenames in tool call rows: Base names shown in rows, with full paths kept in tooltips and expanded details.
+
+**Fixes and Improvements**
+- Shell network approval: Private and loopback targets require explicit approval for each execution. Command deny rules and hard blocks for metadata addresses and Docker sockets are preserved.
+- Stalled and incomplete turns: Silent streams time out, stream errors are reported, failed or stopped turns are displayed, and an error is emitted when turn preparation yields no result.
+- Safer compaction for large inputs: Oversized transcripts are summarized in bounded chunks without truncating tool results. History budgets are validated, and only snapshotted rows are archived before pruning.
+- Chat session indicators: Idle and running indicators are centered with session details.
+
 ## v0.6.0
 
 **Code Review**

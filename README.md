@@ -1,7 +1,7 @@
 # CodeRover
 
 <!-- TODO: replace with logo or hero image -->
-<!-- <p align="center"><img src="assets/logo.png" alt="CodeRover" width="128"></p> -->
+<p align="center"><img src="assets/logo.png" alt="CodeRover" width="128"></p>
 
 <h3 align="center">A local-first coding agent and AI code reviewer, on your machine and on your model.</h3>
 

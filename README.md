@@ -20,8 +20,7 @@
 
 <p align="center">Free to download · Bring your own model · No CodeRover account required</p>
 
-<!-- TODO: demo GIF — 30-45s: attach project → describe task → agent edits + runs tests → review findings -->
-<!-- <p align="center"><img src="assets/demo.gif" alt="CodeRover demo" width="900"></p> -->
+<p align="center"><img src="assets/demo.gif" alt="CodeRover agent exploring a project and explaining how it works" width="900"></p>
 
 ## Why CodeRover
 
@@ -35,8 +34,7 @@ Most coding agents lock you into an editor, a subscription, and a hosted backend
 
 ## See it in action
 
-<!-- TODO: screenshot — agent chat view with tool activity and diff -->
-<!-- <img src="assets/screenshot-agent.png" alt="Coding agent chat" width="900"> -->
+<p align="center"><img src="assets/screenshot-agent.png" alt="Coding agent chat with a delegated sub-agent and the live repository diff" width="900"></p>
 
 Describe a task, watch the agent work, inspect every command and edit.
 
@@ -46,10 +44,9 @@ CodeRover indexes your workspace with full-text search, a symbol graph, and KNN 
 - **Git built in**: inspect status/diff/history, branch and commit, create PRs — remote-touching actions always ask first.
 - **Checkpoints**: per-turn snapshots of every file change, reviewable as diffs and restorable.
 
-<!-- TODO: screenshot — code review findings panel -->
-<!-- <img src="assets/screenshot-review.png" alt="AI code review findings" width="900"> -->
-
 ## Code review that goes deeper than the diff
+
+<p align="center"><img src="assets/screenshot-review.png" alt="AI code review findings with flagged code and a suggested fix" width="900"></p>
 
 Point CodeRover at your working tree, a branch, two refs, or a GitHub pull request:
 
@@ -68,6 +65,8 @@ On GitHub, sign in with device authorization, browse your PR inbox, and review a
 
 ## Your models, your call
 
+<p align="center"><img src="assets/screenshot-providers.png" alt="AI provider settings with GitHub Copilot models" width="720"></p>
+
 | Provider | Notes |
 | --- | --- |
 | Anthropic | API key |
@@ -82,6 +81,8 @@ Multiple provider groups can be configured at once, and the auto router can pick
 
 - **MCP support** — connect any MCP server (stdio, SSE, HTTP) including remote OAuth providers; catalog browsing and per-tool trust controls.
 - **Headless browser** — the agent can navigate pages, click, type, screenshot, and read the console; screenshots go back to the model.
+
+<p align="center"><img src="assets/screenshot-mcp.png" alt="MCP server settings" width="900"></p>
 
 ## Make it yours
 

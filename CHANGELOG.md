@@ -2,6 +2,43 @@
 
 All notable changes to the CodeRover desktop app are documented here.
 
+## v0.8.1
+
+**Performance**
+
+- Skip ignored dependency, build, and cache directories before traversing them or registering file watchers, including node_modules, build, and target.
+- Expand default exclusions for additional language ecosystems and tooling caches.
+- Process startup repository indexing sequentially to reduce competing CPU and disk activity.
+- Stream files into the text index instead of retaining the entire repository’s contents in memory.
+- Coalesce pending semantic-index updates and process them in small background batches.
+- Batch incremental text, symbol, and dependency-graph updates to reduce repeated index commits.
+- Apply ignored-directory pruning and file-size limits to dependency-graph builds.
+
+**Reliability**
+
+- Compute semantic embeddings outside index write locks so inference does not block normal text updates.
+- Reject stale embedding results after files are edited, deleted, or reindexed.
+- Preserve pending semantic-index work across backend restarts.
+- Remove outdated index entries when files become unreadable, oversized, or no longer contain declarations.
+- Serialize symbol and graph writes to prevent overlapping in-process writers.
+- Preserve Git branch-switch detection while excluding recursive watches beneath .git.
+
+## v0.8.0
+
+**Improvements**
+- Group sub-agent tool calls into independently collapsible sections with elapsed-time summaries.
+- Refresh CodeRover branding across the app, splash screen, desktop icons, and favicons.
+- Reuse the shared CodeRover icon in chat avatars, with a simplified working animation that respects reduced-motion preferences.
+- Improve review status and risk badge visibility in dark mode.
+
+**Performance and reliability**
+- Bound streaming buffers and history processing across client and server paths.
+- Reduce repeated work during streamed Markdown rendering and editor updates.
+- Release repository watchers, indexes, terminal sessions, and resolver caches when repositories are removed.
+- Preserve terminal sessions across theme changes.
+- Add timeouts and cleanup for backend processes.
+- Improve Copilot routing fallback.
+
 ## v0.7.0
 
 **Features**

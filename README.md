@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Runnabledev-Inc/coderover-app/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Runnabledev-Inc/coderover-app"></a>
+  <a href="https://github.com/Runnabledev-Inc/coderover-app/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Runnabledev-Inc/coderover-app?include_prereleases&cacheSeconds=300"></a>
   <img alt="Platforms" src="https://img.shields.io/badge/platforms-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-blue">
   <a href="https://github.com/Runnabledev-Inc/coderover-app/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/Runnabledev-Inc/coderover-app/total"></a>
 </p>

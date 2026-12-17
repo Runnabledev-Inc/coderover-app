@@ -2,6 +2,35 @@
 
 All notable changes to the CodeRover desktop app are documented here.
 
+## v0.8.2
+
+**Added**
+
+- Streaming composer keyboard shortcuts.
+- Animated live reasoning and active tool indicators.
+- Distinct icons for parallel agents, sub-agents, completed sub-agents, and MCP file tools.
+- Search icon for the MCP registry.
+- Loading, retry, and clear-filter states in the review interface.
+- Accessibility labels for approval and review controls.
+
+**Improved**
+
+- Hardened review fixes and progress reporting.
+- Improved approval cleanup and rejected-approval handling.
+- Improved shell option highlighting and status precedence.
+- Refined chat timeline spacing, typography, widths, and disclosure controls.
+- Improved nested sub-agent content layout.
+- Improved steering status visibility and review usability.
+- Refined the chat/review presentation.
+
+**Fixed**
+
+- OAuth URL hardening.
+- Stale approval cleanup.
+- MCP file-tool icon handling.
+- Review issue filtering and loading behavior.
+- Streaming and status-related UI edge cases.
+
 ## v0.8.1
 
 **Performance**

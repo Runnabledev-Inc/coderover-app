@@ -147,7 +147,7 @@ Windows may show a SmartScreen publisher warning; current macOS builds are unsig
 
 This repository is the public download, release, and feedback hub for the CodeRover desktop app — it does not contain the application source code. CodeRover is proprietary software; Runnable, Inc. reserves all rights.
 
-- [Latest release](https://github.com/Runnabledev-Inc/coderover-app/releases/latest) · [Changelog](CHANGELOG.md) · [License](LICENSE) · [coderover.dev](https://coderover.dev)
+- [Latest release](https://github.com/Runnabledev-Inc/coderover-app/releases/latest) · [Changelog](CHANGELOG.md) · [License](LICENSE) · [Security policy](SECURITY.md) · [coderover.dev](https://coderover.dev)
 - Bugs and feature requests → [Issues](https://github.com/Runnabledev-Inc/coderover-app/issues)
 
 If CodeRover is useful to you, a ⭐ helps others find it.

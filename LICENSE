@@ -1,0 +1,50 @@
+CodeRover End-User License and Repository Terms
+================================================
+
+Copyright (c) 2025-2026 Runnable, Inc. All rights reserved.
+
+This repository is the public download, release, documentation asset, and issue-tracking hub for the CodeRover desktop application. It does not contain the application source code.
+
+1. License grant
+
+Subject to these terms, Runnable, Inc. grants you a personal, non-exclusive, non-transferable, revocable right to download, install, and use unmodified official CodeRover releases for lawful purposes. This grant does not create a license to the CodeRover source code, trademarks, documentation, website, brand assets, or unrelated repository content unless such content expressly identifies a separate license.
+
+2. Restrictions
+
+Except where applicable law prohibits the restriction, you may not:
+
+- Copy, distribute, sell, sublicense, rent, lend, or make commercial offers based on official or modified CodeRover releases without written permission.
+- Modify, reverse engineer, decompile, disassemble, or otherwise attempt to derive or obtain the source code or underlying implementation of CodeRover.
+- Remove or alter copyright, trademark, license, attribution, or security notices.
+- Use CodeRover or its official materials in a way that infringes third-party rights, violates law, or misrepresents an affiliation or endorsement.
+- Circumvent technical protection or access controls.
+
+You may make one reasonable backup copy for archival purposes. Your provider account, API credentials, cloud services, and model usage remain subject to their respective terms and pricing.
+
+3. Ownership
+
+CodeRover and all related software, designs, documentation, trademarks, and non-third-party assets are owned by Runnable, Inc. or its licensors. No title or ownership rights are transferred to you.
+
+Third-party components remain subject to their applicable licenses and notices.
+
+4. Updates and releases
+
+Runnable, Inc. may provide updates, change features, or discontinue releases or services. Previews and beta releases may be unstable and may be subject to additional terms.
+
+5. No warranty
+
+CodeRover and this repository are provided "AS IS" and "AS AVAILABLE," without warranties of any kind, express or implied, including merchantability, fitness for a particular purpose, title, or non-infringement. You are responsible for reviewing, testing, and approving AI-generated output and commands before use or deployment.
+
+6. Limitation of liability
+
+To the maximum extent permitted by law, Runnable, Inc. and its suppliers will not be liable for indirect, incidental, special, consequential, exemplary, or punitive damages, or any loss of data, profits, use, goodwill, or interruption arising from the use or inability to use CodeRover or this repository. Where liability cannot be excluded, it is limited to the maximum extent permitted by law.
+
+7. Termination
+
+This license terminates automatically if you materially violate it. Runnable, Inc. may discontinue or revoke access to releases or services as permitted by law. Upon termination, stop using and uninstall any distributed copy you are not authorized to retain.
+
+8. Terms
+
+These terms may be updated for future releases or future repository content. The version displayed with a release or at the time of download governs that use. If a provision is unenforceable, the remaining provisions remain in effect.
+
+For permission requests or legal questions, contact Runnable, Inc. through the contact channels on https://coderover.dev.
